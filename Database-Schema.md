@@ -35,3 +35,10 @@
 `user_id`	| integer |	not null, foreign key
 `created_at` |	datetime |	not null
 `updated_at` |	datetime |	not null
+
+## `Images`
+| Column Name  | Data type | Details |
+| ------------- | ------------- | ------------- |
+`id` |	integer	| not null, primary key
+`imageUrl` |	string |	not null
+`user_id` |	integer |	not null, foreign key
