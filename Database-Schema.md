@@ -10,6 +10,8 @@
 |`created_at`	| datetime	| not null
 |`updated_at`	| datetime	| not null
 
+`has_many :routes, :activities, :images`
+
 ## `Routes`
 | Column Name  | Data type | Details |
 | ------------- | ------------- | ------------- |
@@ -21,6 +23,8 @@
 `user_id` |	integer	| not null, foreign key
 `created_at` |	datetime |	not null
 `updated_at` |	datetime |	not null
+
+`belongs_to :user`
 
 ## `Activities`
 | Column Name  | Data type | Details |
@@ -36,9 +40,13 @@
 `created_at` |	datetime |	not null
 `updated_at` |	datetime |	not null
 
+`belongs_to :user`
+
 ## `Images`
 | Column Name  | Data type | Details |
 | ------------- | ------------- | ------------- |
 `id` |	integer	| not null, primary key
 `imageUrl` |	string |	not null
 `user_id` |	integer |	not null, foreign key
+
+`belongs_to :user`
