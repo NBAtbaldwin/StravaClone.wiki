@@ -14,7 +14,7 @@
 | Column Name  | Data type | Details |
 | ------------- | ------------- | ------------- |
 `id` |	integer	| not null, primary key
-`workout_type` |	string	| not null
+`activity_type` |	string	| not null
 `route_name` |	string	| not null, unique within scope of user id
 `description` |	string	|
 `coordinates` | 	array or other? |	not null
@@ -22,7 +22,7 @@
 `created_at` |	datetime |	not null
 `updated_at` |	datetime |	not null
 
-## `Workouts`
+## `Activities`
 | Column Name  | Data type | Details |
 | ------------- | ------------- | ------------- |
 `id` |	integer	| not null, primary key
