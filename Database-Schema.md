@@ -19,7 +19,7 @@
 `activity_type` |	string	| not null
 `route_name` |	string	| not null, unique within scope of user id
 `description` |	string	|
-`coordinates` | 	array or other? |	not null
+`coordinates` | 	string (polyline) |	not null
 `user_id` |	integer	| not null, foreign key
 `created_at` |	datetime |	not null
 `updated_at` |	datetime |	not null
